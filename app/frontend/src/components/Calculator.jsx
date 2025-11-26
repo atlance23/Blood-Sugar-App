@@ -1,7 +1,7 @@
 export default function Calculator() {
     const calculateDose = () => {
         // Constants for Insulin Sensitivity Factor (ISF) and Insulin-to-Carb Ratio (ICR)
-        const ISF = 50;
+        const ISF = 40;
         const ICR = 15;
         const TARGET_BG = 160;
         
